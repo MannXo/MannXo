@@ -12,8 +12,8 @@ These days I'm a chef at [DataChef](https://datachef.new).
 
 ---
 
-If you're working on something interesting — an open source project, a paper
-idea, or just a problem you can't stop thinking about — I'm genuinely up for
+If you're working on something interesting, an open source project, a paper
+idea, or just a problem you can't stop thinking about. I'm genuinely up for
 a conversation. The best things I've worked on started with someone saying
 *"hey, what do you think about..."*
 
